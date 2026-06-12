@@ -1,0 +1,115 @@
+Project Title
+
+Smart Study Planner and Task Management System
+
+
+
+
+Problem Statement
+
+Students often struggle to organize their study schedules, assignments, and examination preparation. Managing tasks manually can lead to missed deadlines and poor time management.
+The Smart Study Planner and Task Management System is a web-based application that helps students create, manage, and track their study tasks efficiently. The system allows users to add tasks, set deadlines, monitor progress, and improve productivity through proper planning.
+
+
+
+Objectives
+
+Create and manage study tasks.
+Set deadlines for assignments and exams.
+Track task completion status.
+Organize tasks subject-wise.
+Improve time management and productivity.
+
+
+
+Frontend
+
+The frontend is responsible for the user interface.
+
+Technologies Used:
+HTML
+CSS
+Bootstrap
+React.js
+
+Frontend Features:
+Dashboard
+Add Task Form
+Task List
+Search Tasks
+Mark Tasks as Completed
+Progress Display
+
+
+Backend
+The backend handles business logic and API requests.
+
+Technologies Used:
+Java
+Spring Boot
+Spring Data JPA
+REST API
+
+Backend Features:
+Create Task API
+View Tasks API
+Update Task API
+Delete Task API
+Search Task API
+
+
+
+Database
+The database stores all task information.
+Database Options:
+MySQL (Recommended)
+PostgreSQL
+
+Database Table: Tasks
+Field Name
+Data Type
+id
+BIGINT
+title
+VARCHAR(100)
+subject
+VARCHAR(50)
+deadline
+DATE
+priority
+VARCHAR(20)
+status
+VARCHAR(20)
+Additional Technologies
+Axios (API communication)
+Git & GitHub (Version Control)
+Postman (API Testing)
+
+
+
+Expected Outcome
+The system will provide a simple and efficient platform for students to manage their study plans, track progress, and complete academic tasks on time.
+
+
+Tech Stack Summary
+Layer
+
+Technology
+
+Frontend
+HTML, CSS, Bootstrap, React.js
+
+
+Backend
+Java, Spring Boot
+
+
+
+Database
+MySQL
+
+API Testing
+Postman
+
+Version Control
+GitHub
